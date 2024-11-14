@@ -1,6 +1,6 @@
 Welcome to the look-and-feel-corporate-identity wiki!
 
-**Waar bestaat RGB uit?**
+## Waar bestaat RGB uit?
 
 RGB bestaat uit de drie primaire kleuren: rood, groen en blauw.
 
